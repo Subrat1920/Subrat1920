@@ -1,3 +1,4 @@
+
 ## Hi there 👋
 
 <!--
@@ -22,24 +23,28 @@ Here are some ideas to get you started:
 
 <p align="center">
   <img
-    src="./assets/profile/top-languages.svg"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subrat1920&layout=compact&theme=github_dark&hide_border=true"
     alt="Top Languages"
-    width="520"
   />
 </p>
 
 <p align="center">
   <img
-    src="./assets/profile/activity-graph.svg"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Subrat1920&theme=github-compact&hide_border=true"
     alt="GitHub Activity Graph"
-    width="760"
   />
 </p>
 
 <p align="center">
   <img
-    src="./assets/profile/github-stats.svg"
+    src="https://github-readme-stats.vercel.app/api?username=Subrat1920&show_icons=true&theme=github_dark&hide_border=true"
     alt="GitHub Stats"
-    width="520"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=Subrat1920&theme=github-dark&hide_border=true"
+    alt="GitHub Contribution Streak"
   />
 </p>
