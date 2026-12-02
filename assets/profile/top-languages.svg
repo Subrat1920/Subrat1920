@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="230" viewBox="0 0 520 230" role="img" aria-label="Most Used Languages">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient></defs>
+<rect width="100%" height="100%" rx="14" fill="url(#bg)" stroke="#30363d"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#e6edf3">
+<text x="24" y="34" font-size="18" font-weight="700">Most Used Languages</text>
+<text x="24" y="55" font-size="11" fill="#8b949e">Based on 40 non-fork public repositories</text>
+
+<rect x="24.0" y="82" width="395.9" height="12" fill="#3572A5"/>
+<rect x="419.9" y="82" width="38.1" height="12" fill="#f1e05a"/>
+<rect x="458.1" y="82" width="20.6" height="12" fill="#e34c26"/>
+<rect x="478.6" y="82" width="11.0" height="12" fill="#563d7c"/>
+<rect x="489.6" y="82" width="3.4" height="12" fill="#2b7489"/>
+<rect x="493.0" y="82" width="1.0" height="12" fill="#178600"/>
+<rect x="493.6" y="82" width="1.0" height="12" fill="#4F5D95"/>
+<rect x="494.3" y="82" width="1.0" height="12" fill="#dea584"/>
+<circle cx="28" cy="121" r="5" fill="#3572A5"/>
+<text x="41" y="125" font-size="12">Python</text>
+<text x="238" y="125" text-anchor="end" font-size="11" fill="#8b949e">83.9%</text>
+<circle cx="268" cy="121" r="5" fill="#f1e05a"/>
+<text x="281" y="125" font-size="12">Jupyter Notebook</text>
+<text x="478" y="125" text-anchor="end" font-size="11" fill="#8b949e">8.1%</text>
+<circle cx="28" cy="146" r="5" fill="#e34c26"/>
+<text x="41" y="150" font-size="12">C++</text>
+<text x="238" y="150" text-anchor="end" font-size="11" fill="#8b949e">4.4%</text>
+<circle cx="268" cy="146" r="5" fill="#563d7c"/>
+<text x="281" y="150" font-size="12">Cython</text>
+<text x="478" y="150" text-anchor="end" font-size="11" fill="#8b949e">2.3%</text>
+<circle cx="28" cy="171" r="5" fill="#2b7489"/>
+<text x="41" y="175" font-size="12">C</text>
+<text x="238" y="175" text-anchor="end" font-size="11" fill="#8b949e">0.7%</text>
+<circle cx="268" cy="171" r="5" fill="#178600"/>
+<text x="281" y="175" font-size="12">HTML</text>
+<text x="478" y="175" text-anchor="end" font-size="11" fill="#8b949e">0.1%</text>
+<circle cx="28" cy="196" r="5" fill="#4F5D95"/>
+<text x="41" y="200" font-size="12">CMake</text>
+<text x="238" y="200" text-anchor="end" font-size="11" fill="#8b949e">0.1%</text>
+<circle cx="268" cy="196" r="5" fill="#dea584"/>
+<text x="281" y="200" font-size="12">JavaScript</text>
+<text x="478" y="200" text-anchor="end" font-size="11" fill="#8b949e">0.1%</text>
+</g></svg>
