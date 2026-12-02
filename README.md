@@ -33,13 +33,6 @@ Here are some ideas to get you started:
 
 <p align="center">
   <img
-    src="./assets/profile/activity-graph.svg"
-    alt="GitHub Activity Graph"
-  />
-</p>
-
-<p align="center">
-  <img
     src="./assets/profile/github-stats.svg"
     alt="GitHub Stats"
   />
