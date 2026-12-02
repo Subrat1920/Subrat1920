@@ -21,26 +21,30 @@ Here are some ideas to get you started:
 
 <!-- GitHub Profile Analytics -->
 
+
+<!-- GitHub Profile Analytics -->
+
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subrat1920&layout=compact&theme=github_dark&hide_border=true"
+    src="./assets/profile/top-languages.svg"
     alt="Top Languages"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Subrat1920&theme=github-compact&hide_border=true"
+    src="./assets/profile/activity-graph.svg"
     alt="GitHub Activity Graph"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Subrat1920&show_icons=true&theme=github_dark&hide_border=true"
+    src="./assets/profile/github-stats.svg"
     alt="GitHub Stats"
   />
 </p>
+
 
 <p align="center">
   <img
